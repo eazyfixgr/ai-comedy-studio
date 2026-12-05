@@ -12,6 +12,23 @@ Windows desktop εφαρμογή για παραγωγή κωμικών επει
 υποδομή αξιοπιστίας της 0.2.0. Το αναλυτικό πλάνο
 για όλες τις επόμενες λειτουργίες βρίσκεται στο [`ROADMAP.md`](ROADMAP.md).
 
+## Λήψη / Download
+
+Κατέβασε το **AIComedyStudio-0.3.0-windows.exe** από τη σελίδα
+[Releases](https://github.com/eazyfixgr/ai-comedy-studio/releases).
+Είναι portable EXE για Windows — δεν χρειάζεται εγκατάσταση Python.
+
+## Build portable EXE
+
+Διπλό κλικ στο **`build_exe.bat`**. Χρησιμοποιεί το `.venv` και το PyInstaller,
+και δημιουργεί:
+
+```
+release/AIComedyStudio-<version>-windows.exe
+```
+
+Άλλαξε το `build_version.json` πριν από κάθε release.
+
 ## Τι λειτουργεί τώρα
 
 - Dashboard με στατιστικά, σειρές, πρόσφατες εργασίες και κατάσταση providers.

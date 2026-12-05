@@ -7,6 +7,9 @@ __pycache__/
 _screens/
 build/
 dist/
+release/
+build-tools/
+*.spec
 *.log
 /database/
 /workspace/

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-comedy-studio"
+version = "0.3.0"
+description = "Windows desktop studio for consistent AI-generated comedy episodes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.8",
+    "SQLAlchemy>=2.0",
+    "pydantic>=2.7",
+    "httpx>=0.27",
+    "Pillow>=10.0",
+    "keyring>=24.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ai-comedy-studio = "app.main:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
